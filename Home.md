@@ -1,91 +1,34 @@
-EZPZdb
-Easy and Redundant 100% JavaScript database.
-```
-npm install ezpzdb
-```
-```
-const db = require('ezpzdb')('./dirname')
-```
-  <h1>Examples</h1>
-<h2> Creating a new entry</h2>
+<a href="https://nodei.co/npm/ezpzdb/"><img src="https://nodei.co/npm/ezpzdb.png?compact=true"></a>
+<h2>About</h2>
+EZPZdb is an easy to use directory per entry, file per place and value database system which is for users looking to escape the JSON databases they're hooked on. This is not a permanent solution but is simply to give those people a slightly easier and redundant solution. Due to the file per place, in the rare chance of corruption only one single value could ever be corrupted.
+
+EZPZdb is in it's beta stages so a lot of functionality is planned for the future.
+
+<h2>Installing</h2>
+Simply add the package and nothing else. It's a standalone package only requiring a built in node feature (fs)
+
+```npm install ezpzdb```
+
+<h2>Example</h2>
 
 ```js
-const db = const db = require('ezpzdb')('./database')
-db.create('entry', {
-  place1: value1,
-  place2: value2
+const db = require('ezpzdb')('./database')
+
+db.create("entry1", {
+place1: "value1",
+place2: "value2"
 })
+
+db.find('entry1','place1')
+//Returns "value1"
+//More examples and all functions found on official docs.
 ```
-<h2> Getting values from the entry </h2>
+<h2> Links</h2>
 
-```js
-db.find('entry','place1')
-//Expected response: value1
-```
-<h2> Setting independent values in an entry/Setting a new value</h2>
+[Basic Documentation](https://github.com/jpbberry/EZPZdb/wiki/Documentation)
 
-```js
-db.set('entry','place1','value3')
-```
-<h2> Getting every value in an entry </h2>
+[More Examples](https://github.com/jpbberry/EZPZdb/wiki/Examples)
 
-```js
-db.findAll('entry')
-//Expected response: {place1: 'value3', place2: 'value2'}
-```
-<h2> Deleting an entry or place </h2>
+[GitHub](https://github.com/jpbberry/ezpzdb)
 
-```js
-db.delete('entry','place2')
-//Deletes single place
-db.deleteAll('entry')
-//Removes entry and all of it's values
-```
-
-  <h1>Basic Docs:</h1>
- 
- 
-  <h2>.create(file, value)</h2>
-  <h3>Creates new entry out of json Object </h3>
-  
-File: string idicating entry name
-       
-Value: JSON Object (string+bool+int+float) 
- 
- 
-  <h2>.set(File, Place, Value)</h2>
-  <h3>Sets certain place as new value</h3>
-
-File: string idicating entry name
-
-Place: the entries key the location value is stored
-
-Value: New value for Place
-
-
-  <h2>.find(File, Place)</h2>
-  <h3>Returns one value from the place in entry File</h3>
-
-File: string idicating entry name
-
-Place: Key of whos value you want to get
-
-
-  <h2>.findAll(File)</h2>
-  <h3>Returns any and all places with values in JSON object format (stringed)</h3>
-
-File: string idicating entry name
-
-  
-  <h2>.delete(File,Place)</h2>
-  <h3>Delete's specific place key in entry</h3>
-
-File: string idicating entry name
-
-Place: Key of whos value you want to delete
-  
-  
-  <h2>.deleteAll(File)</h2>
-  <h3>Remove all places and values and wipe entry completely</h3>
-
-File: string idicating entry name
+[NPM](https://npmjs.com/package/ezpzdb)
