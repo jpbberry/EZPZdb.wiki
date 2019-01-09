@@ -1,4 +1,4 @@
-<h1>Basic Docs:</h1>
+<h1>Methods:</h1>
  
  
   <h2>.create(file, value)</h2>
