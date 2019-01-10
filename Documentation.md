@@ -74,6 +74,7 @@ NewFile: The file in which the backup will be stored
   <h3>Imports file from backup into the current database</h3>
 
 BackupFile: Generated from the .backup() function.
+
 ReWrite: Boolean, whether to delete the database and then import or just write all the values into the db. (default: false)
 
 
