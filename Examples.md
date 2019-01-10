@@ -36,6 +36,13 @@ db.delete('entry','place2')
 db.deleteAll('entry')
 //Removes entry and all of it's values
 ```
+<h2>Getting every value in a database</h2>
+
+```js
+//Pretend we made another entry called 'entry2'
+db.getAll()
+//Expected response: {'entry':{'place1':'value3','place2':'value2'},'entry2':{'values':'here'}}
+```
 <h2> Using multiple databases </h2>
 
 ```js
