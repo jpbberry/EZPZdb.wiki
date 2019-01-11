@@ -1,3 +1,12 @@
+<h1>Creating a new database</h1>
+```js
+let database = new db(folder,password)
+```
+
+Folder: The folder in which the new database will be stored (If the folder does not already exist the program will automatically make one.
+
+Password: This is not a password that locks users out of the database from deleting/setting new values, all it does is encrypt the data being set. The same password used on the `new db()` line will be used to decrypt it, every method automatically decrypts it for easy use. Leave blank for unencrypted (Uses [CryptoJS](https://npmjs.com/package/cryptojs)'s AES encryption function.
+
 <h1>Methods:</h1>
  
  
