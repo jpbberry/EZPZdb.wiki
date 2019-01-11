@@ -1,4 +1,5 @@
 <h1>Creating a new database</h1>
+
 ```js
 let database = new db(folder,password)
 ```
