@@ -32,3 +32,5 @@ db.find('entry1','place1')
 [GitHub](https://github.com/jpbberry/ezpzdb)
 
 [NPM](https://npmjs.com/package/ezpzdb)
+
+[owo]: https://google.com
